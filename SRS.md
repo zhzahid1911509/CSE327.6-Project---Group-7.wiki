@@ -95,6 +95,108 @@ We have assumed that -
 
 ***
 
+# Chapter 3
+## 3. Requirements
+## 3.1. Function Requirement
+## 3.1.1 FR1
+**Title:** Doctor Registration <br>
+**Description:** As a doctor, I want to create a personal account to quickly log in to my account to check my appointment lists. The user must provide the name, contact no, email address, date of birth, gender, address, preferable day and time, qualification, BMDC reg, username, and password. The username and password are required to log in.<br>
+**Confirmation:**
+* Success: Registered account and refer to login page. Your registration is done successfully.
+* Failure – display message:
+   * “Username already exists.”
+   * “Password is not strong.”
+   * "Username cannot be empty."
+   * "Password cannot be empty."
+   * “BMDC Registration No. must be required.”
+## 3.1.2. FR2
+**Title:** Patient Registration <br>
+**Description:** As a patient, I want to create a personal account to quickly log in to my account, check the doctor's list, choose my desired doctor, and make an appointment. The user must provide the name, contact no, email, date of birth, gender, address, username, and password. The username and password are needed to log in.<br>
+**Confirmation:**
+* Success: registered account and refer to the login page. Your registration is done successfully.
+* Failure – display message:
+   * “Username already exists.”
+   * “Password is not strong.”
+   * "Username cannot be empty."
+   * "Password cannot be empty."
+## 3.1.3. FR3
+**Title:** Doctor Login <br>
+**Description:** As a doctor, I need to log in to the website to check my appointment lists. <br>
+**Confirmation:**
+* The user has to go to the login panel to get to a separate page, where he has to write his username and password to log in to the website.
+* Users can also click the Register/Sign-up button if they haven't created an account yet.
+* Success- Login successfully and refer to the user’s profile.
+* Failure – display message:
+   * “Wrong username or password. Try again”
+   * “Forgot Password?” click to get steps for resetting the password
+## 3.1.4. FR4
+**Title:** Patient Login <br>
+**Description:** As a patient, I need to log in to the website to get the services. <br>
+**Confirmation:**
+* The user has to go to the login panel to get to a separate page, where he has to write his username and password to log in to the website.
+* Users can also click the Register/Sign-up button if they haven't created an account yet.
+* Success- Login successfully and refer to the user’s profile.
+* Failure- display the message:
+   * “Wrong username or password. Try again”
+   * “Forgot Password?” click to get steps for resetting the password
+## 3.1.5. FR5
+**Title:** Video Call <br>
+**Description:** As a user, I need a video calling service to consult doctors. <br>
+**Confirmation:**
+* The user needs to get the provided meet link of the doctor.
+* Users can click the link and join the room at the appointment time.
+## 3.1.6. FR6
+**Title:** Emergency Call <br>
+**Description:** As a user, I need an emergency calling service to get emergency help if I need it. <br>
+**Confirmation:**
+* Users can have emergency services by clicking the ‘Call now’ button.
+* Users can avail the emergency calling service without any registration.
+## 3.1.7. FR7
+**Title:** User payment <br>
+**Description:** As a user, I want to pay by credit card/another financial service to pay the bill and make appointments easily. <br>
+**Confirmation:**
+* The user needs to click on the method he wants to pay the bill by.
+* Click Confirm, The appointment is confirmed.
+## 3.1.8. FR8
+**Title:** BMI Calculator <br>
+**Description:** As a user, I need a BMI calculator feature to know the level of my BMI and take the necessary steps. <br>
+**Confirmation:**
+* The user has to log in to the account for the website.
+* The user needs to go to the BMI Calculator section.
+* The user has to give the required information (height and weight).
+* Click on ‘Submit,’ and the calculated BMI value will be shown.
+## 3.1.9. FR9
+**Title:** Ambulance Service <br>
+**Description:** As a user, I need to get emergency services such as ambulances to help myself in time of need. <br>
+**Confirmation:**
+* Users can have emergency services by clicking the emergency option in the web application. The user can urgently communicate with the nearest pickup service, maintenance store to pick up his car, or ambulance service to transport a patient in every time of emergency.
+* Users can avail the emergency service without any registration.
+## 3.1.10. FR10
+**Title:** Online Medicine Shop <br>
+**Description:** As a user, I need an online medicine shop to buy medicines that I need easily. <br>
+**Confirmation:**
+* The user can choose the required medicines from the online medicine shop.
+* The user needs to add the medicine to the cart.
+* After adding to the cart, the user must confirm the order and complete the payment process.
+## 3.2 Non-Functional Requirements
+**3.2.1. The Performance-** This system can work quite fast. Anyone from anywhere can use the website effortlessly.
+**3.2.2. Safety-** Safety considerations are critical for every system. Our solution assures that consumer data should be hidden.
+**3.2.3. Security-** The system ensures a high level of security.
+**3.2.4. Quality-** The system provides the most efficient services at a reasonable price..
+**3.2.5. Availability-** The system will be available at all times.
+**3.2.6. Usability-** the system will be user-friendly and meet all the user requirements.
+**3.2.7. Reusability-** The system can be reused in another application with further development.
+**3.2.8. Maintainability-** Users should receive services that are accurate and sufficient.
+A non-functional criterion will determine how well the functional behavior is displayed.
+Advantages of non-functional requirements:
+* Less amount of bugs
+* Improved performance and speed
+* Higher-quality coding
+* Enhanced security environment
+
+***
+
+
 
 
 
