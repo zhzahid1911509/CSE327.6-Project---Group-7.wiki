@@ -23,7 +23,7 @@ consulting with expert doctors. Besides this, there will be a medicine shop on t
 which the patient can get the opportunity to buy medicine. Besides this, there will be an Ambulance
 Service and a simple BMI calculator. Overall, we can say that our website will have a positive
 impact because the system is reliable, enhancing telemedicine services countrywide for people
-with online access. And we hope that the patients will benefit greatly from using our website
+with online access. And we hope that the patients will benefit greatly from using our website.
 
 ## 1.1 Purpose
 The main purpose of this telemedicine website is to ensure better treatment for the patients while
@@ -46,11 +46,11 @@ calculate their BMI.
 This is a telemedicine website, so there will be some facilities like doctor-patient consultation,
 online medicine service, online ambulance service, and a simple BMI calculator. So our main goal
 is to gather different telemedicine services into a single platform so that the users can easily avail
-these services while staying at home
+these services while staying at home.
 ## 1.5 Risk Definitions
 * Too many server requests are not controllable for the server.
 * If too many users try to access the website at the same time, then it may create server traffic.
-* There might be a chance of leaking the users’ (doctors and patients) information
+* There might be a chance of leaking the users’ (doctors and patients) information.
 
 ***
 
