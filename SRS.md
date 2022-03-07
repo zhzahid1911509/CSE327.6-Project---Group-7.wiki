@@ -96,7 +96,7 @@ We have assumed that -
 ***
 
 # Chapter 3
-## 3. Requirements
+## Requirements
 ## 3.1. Functional Requirements
 ## 3.1.1 FR1
 **Title:** Doctor Registration <br>
