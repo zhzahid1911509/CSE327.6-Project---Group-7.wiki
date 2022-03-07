@@ -97,7 +97,7 @@ We have assumed that -
 
 # Chapter 3
 ## 3. Requirements
-## 3.1. Function Requirement
+## 3.1. Functional Requirements
 ## 3.1.1 FR1
 **Title:** Doctor Registration <br>
 **Description:** As a doctor, I want to create a personal account to quickly log in to my account to check my appointment lists. The user must provide the name, contact no, email address, date of birth, gender, address, preferable day and time, qualification, BMDC reg, username, and password. The username and password are required to log in.<br>
