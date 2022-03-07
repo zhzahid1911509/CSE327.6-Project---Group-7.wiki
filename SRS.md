@@ -67,8 +67,7 @@ Our web application will be an inter-communication platform for its users. Our t
 * Doctors
 * Ambulance Service Providers
 * Medicine Shop Owners<br><br>
-**Patients**: Patients can register to the system and store personal information such as - name, email address, contact number, etc., into the database system. They can make appointments with doctors and consult with them through a real-time video calling system. They can receive prescriptions from doctors in PDF format. They can also get emergency ambulance services and buy medicine from online medicine stores.
-<br>      
+**Patients**: Patients can register to the system and store personal information such as - name, email address, contact number, etc., into the database system. They can make appointments with doctors and consult with them through a real-time video calling system. They can receive prescriptions from doctors in PDF format. They can also get emergency ambulance services and buy medicine from online medicine stores.     
 **Doctors**: Doctors can register to the system and store personal information such as - name, email address, contact number, qualification, medical specialties, etc., into the database system. Doctors can go live through video conferences if they want to communicate with patients in real-time. They can also write prescriptions and submit them into the database system of their patients. They can also see the patient appointment list.<br>
 **Ambulance Service Providers**: They can store their information like their name, contact no., and website link.<br>
 **Medicine Shop Owners**: They can store their product information such as medicine name, unit price, etc. in the database.<br>
