@@ -179,15 +179,15 @@ We have assumed that -
 * The user needs to add the medicine to the cart.
 * After adding to the cart, the user must confirm the order and complete the payment process.
 ## 3.2 Non-Functional Requirements
-**3.2.1. The Performance-** This system can work quite fast. Anyone from anywhere can use the website effortlessly.
-**3.2.2. Safety-** Safety considerations are critical for every system. Our solution assures that consumer data should be hidden.
-**3.2.3. Security-** The system ensures a high level of security.
-**3.2.4. Quality-** The system provides the most efficient services at a reasonable price..
-**3.2.5. Availability-** The system will be available at all times.
-**3.2.6. Usability-** the system will be user-friendly and meet all the user requirements.
-**3.2.7. Reusability-** The system can be reused in another application with further development.
-**3.2.8. Maintainability-** Users should receive services that are accurate and sufficient.
-A non-functional criterion will determine how well the functional behavior is displayed.
+**3.2.1. The Performance-** This system can work quite fast. Anyone from anywhere can use the website effortlessly.<br>
+**3.2.2. Safety-** Safety considerations are critical for every system. Our solution assures that consumer data should be hidden.<br>
+**3.2.3. Security-** The system ensures a high level of security.<br>
+**3.2.4. Quality-** The system provides the most efficient services at a reasonable price.<br>
+**3.2.5. Availability-** The system will be available at all times.<br>
+**3.2.6. Usability-** the system will be user-friendly and meet all the user requirements.<br>
+**3.2.7. Reusability-** The system can be reused in another application with further development.<br>
+**3.2.8. Maintainability-** Users should receive services that are accurate and sufficient.<br>
+A non-functional criterion will determine how well the functional behavior is displayed.<br>
 Advantages of non-functional requirements:
 * Less amount of bugs
 * Improved performance and speed
