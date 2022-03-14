@@ -10,7 +10,7 @@ End Time: 11:00 PM
 ### Actions:
 1. A member will create a Trello board for the Project.<br>
 2. A member will create required Slack channels for the Project.<br>
-3. A member will create GitHub Repository and GitHub Wiki.<br>
+3. A member will create GitHub Repository and GitHub Wiki for the Project.<br>
 4. The team will complete the Software Requirements Specification (SRS) and upload it to the GitHub Repository and Wiki.   
 
 | Action   | Allocated Team Member(s) | Deadlines |
