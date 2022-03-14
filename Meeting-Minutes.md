@@ -13,9 +13,9 @@ End Time: 11:00 PM
 3. A member will create GitHub Repository and GitHub Wiki.<br>
 4. The team will complete the Software Requirements Specification (SRS) and upload it to the GitHub Repository and Wiki.   
 
-| Action   | Allocated team member(s) | deadline |
-|----------|--------------------------|----------| 
+| Action   | Allocated Team Member(s) | Deadlines |
+|----------|--------------------------|-----------| 
 | Action 1 |           TMK            |08-03-2022|
-| Action 2 |           TMK            |08-03-2022|
+| Action 2 |            TMK           |08-03-2022|
 | Action 3 |           ZH             |08-03-2022|
-| Action 4 |       ZH, TMK, RI        |11-03-2022|	
+| Action 4 |        ZH, TMK, RI       |11-03-2022|	
