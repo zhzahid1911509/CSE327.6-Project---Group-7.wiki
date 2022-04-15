@@ -1,8 +1,8 @@
-## Documentation Tool: phpDocumentor
+## Documentation Tool: Scribe
 ***
-### How to Install phpDocumentor
+### How to Install Scribe
 Follow the steps showed in the Link given below:<br>
-link: [Installation Process](https://docs.phpdoc.org/3.0/guide/getting-started/installing.html#installation)
-### How to use phpDocumentor
-Youtube Video Link: [Tutorial Link](https://www.youtube.com/watch?v=dzOQZzYvm0A)<br>
-Steps to follow: [Guidelines](https://docs.phpdoc.org/guide/guides/running-phpdocumentor.html)
+link: [Installation Process](https://scribe.readthedocs.io/en/latest/guide-getting-started.html)
+### How to use Scribe
+Youtube Video Link: [Tutorial Link](https://youtu.be/a3nQrBEtufw)<br>
+Steps to follow: [Guidelines](https://scribe.readthedocs.io/en/latest/guide-getting-started.html#basic-configuration)
