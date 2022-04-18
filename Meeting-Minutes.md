@@ -23,9 +23,9 @@ End Time: 11:00 PM
 
 
 
-## Meeting Minutes - 1
+## Meeting Minutes - 2
 ***
-Date: 07-03-2022<br> 
+Date: 14-04-2022<br> 
 Location: Google Meet<br>
 Attendees: Zahid Hasan (ZH), Towsif Muhtadi Khan (TMK), Rafidul Islam (RI)<br>
 Start Time: 10:20 PM<br>
