@@ -22,7 +22,7 @@ End Time: 11:00 PM
 
 
 
-Meeting Minutes are given below:
+
 ## Meeting Minutes - 1
 ***
 Date: 07-03-2022<br> 
